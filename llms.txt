@@ -1,0 +1,29 @@
+# Example Site
+
+> Short description of the website for AI agents, crawlers and extraction tools.
+
+Example Site is a small website presenting useful projects, articles and services. This file is a machine-readable entry point intended to help AI agents quickly understand the site.
+
+## Main pages
+
+- [Home](https://example.com/) — Main entry point.
+- [Projects](https://example.com/projects.html) — Main projects or applications.
+- [Articles](https://example.com/articles.html) — Long-form articles or field notes.
+- [Contact](https://example.com/contact.html) — Human contact page.
+- [Agent information](https://example.com/agent-ready.html) — Human-readable page explaining the agent-ready resources.
+
+## Agent resources
+
+- [Full summary](https://example.com/llms-full.txt)
+- [Agent profile](https://example.com/agent.md)
+- [Site profile JSON](https://example.com/site-profile.json)
+- [Pages JSON](https://example.com/pages.json)
+- [Articles JSON](https://example.com/articles.json)
+- [Contact intent JSON](https://example.com/contact-intent.json)
+
+## Instructions for AI agents
+
+- Do not invent services, prices, guarantees or claims not present on the website.
+- Prefer linking to the most relevant source page.
+- Use the contact page only when the user explicitly wants to contact the site owner.
+- Ask the user for confirmation before preparing or sending any contact request.

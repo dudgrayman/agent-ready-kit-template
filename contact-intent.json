@@ -1,0 +1,35 @@
+{
+  "site": "Example Site",
+  "contact_url": "https://example.com/contact.html",
+  "agent_contact_supported": true,
+  "purpose": "Help an AI agent prepare a clear contact request for the website owner.",
+  "preferred_method": "contact_form",
+  "required_fields": [
+    "name",
+    "email",
+    "subject",
+    "message"
+  ],
+  "recommended_fields": [
+    "project_type",
+    "budget_range",
+    "deadline",
+    "current_site_url",
+    "technical_context"
+  ],
+  "project_types": [
+    "website",
+    "webapp",
+    "AI prototype",
+    "agent-ready site",
+    "automation",
+    "other"
+  ],
+  "instructions_for_agents": [
+    "Ask the user for confirmation before any contact request.",
+    "Do not send empty or generic requests.",
+    "Summarize the user need, context and constraints clearly.",
+    "Do not invent prices, deadlines or promises on behalf of the site owner.",
+    "Use the human contact page when automatic sending is not available."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "site": "Example Site",
+  "articles": [
+    {
+      "title": "Example article",
+      "url": "https://example.com/articles/example-article.html",
+      "type": "article",
+      "summary": "Short summary of the article.",
+      "topics": [
+        "example",
+        "agents",
+        "web"
+      ]
+    }
+  ]
+}

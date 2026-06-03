@@ -1,0 +1,29 @@
+{
+  "site": "Example Site",
+  "pages": [
+    {
+      "title": "Home",
+      "url": "https://example.com/",
+      "type": "home",
+      "description": "Main entry point of the website."
+    },
+    {
+      "title": "Projects",
+      "url": "https://example.com/projects.html",
+      "type": "projects",
+      "description": "Page listing the main projects or applications."
+    },
+    {
+      "title": "Articles",
+      "url": "https://example.com/articles.html",
+      "type": "articles",
+      "description": "Page listing long-form articles or field notes."
+    },
+    {
+      "title": "Contact",
+      "url": "https://example.com/contact.html",
+      "type": "contact",
+      "description": "Human contact page."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "site_name": "Example Site",
+  "site_url": "https://example.com/",
+  "type": "small independent website",
+  "description": "A small website exposing both human-readable pages and machine-readable resources for AI agents.",
+  "language": "en",
+  "agent_ready": true,
+  "main_topics": [
+    "web tools",
+    "AI agents",
+    "structured metadata",
+    "small websites"
+  ],
+  "resources": {
+    "llms": "https://example.com/llms.txt",
+    "llms_full": "https://example.com/llms-full.txt",
+    "agent_profile": "https://example.com/agent.md",
+    "pages": "https://example.com/pages.json",
+    "articles": "https://example.com/articles.json",
+    "contact_intent": "https://example.com/contact-intent.json",
+    "sitemap": "https://example.com/sitemap-google.xml"
+  }
+}

@@ -1,0 +1,45 @@
+# Example Site — Full agent-readable summary
+
+## Purpose
+
+This file provides a longer, cleaner and more complete summary of the website for AI agents, crawlers, research tools and extraction systems.
+
+## Website identity
+
+- Site name: Example Site
+- Main URL: https://example.com/
+- Type: small independent website
+- Topics: useful web tools, articles, projects, practical experiments
+- Language: English or French, depending on the website
+
+## What agents should understand
+
+Example Site should be understood as a small structured website. It exposes public pages for humans and additional machine-readable files for agents.
+
+## Main public pages
+
+- Home: https://example.com/
+- Projects: https://example.com/projects.html
+- Articles: https://example.com/articles.html
+- Contact: https://example.com/contact.html
+- Agent-ready information: https://example.com/agent-ready.html
+
+## Machine-readable resources
+
+- https://example.com/llms.txt
+- https://example.com/agent.md
+- https://example.com/site-profile.json
+- https://example.com/pages.json
+- https://example.com/articles.json
+- https://example.com/contact-intent.json
+- https://example.com/sitemap-google.xml
+
+## Recommended agent behavior
+
+Agents may use these resources to summarize the website, identify relevant pages, retrieve structured metadata and prepare a clear contact request.
+
+Agents should not:
+- invent unavailable services;
+- claim that the website guarantees visibility in AI search engines;
+- present the site as larger or more formal than it is;
+- send contact requests without user confirmation.
